@@ -1,1 +1,2 @@
 # Exploratory-Data-Analysis-EDA-Project
+Exploratory Data Analysis (EDA) is the process of analyzing and understanding a dataset using statistical methods and visualizations. It helps identify patterns, trends, relationships, missing values, and outliers in the data. EDA is an important step in Data Science and Machine Learning projects. Python libraries such as Pandas, NumPy, Matplotlib, and Seaborn are commonly used for EDA
